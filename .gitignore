@@ -1,0 +1,15 @@
+# Executables and Libraries
+*.exe
+*.o
+*.so
+*.dll
+
+# Go build directories
+/bin/
+
+# Dependency directories
+/vendor/
+
+# Go module cache
+# .idea (If using JetBrains IDEs)
+.DS_Store
